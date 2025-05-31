@@ -1,0 +1,1 @@
+<iframe src="https://archive.org/embed/pt_windows_7_sp1_with_update_7601.27017_aio_6in1_x86_v24.03.12_by_adguard" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
